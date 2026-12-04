@@ -1,0 +1,50 @@
+{"id": "Q001", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 1.0000000000000002, "context_recall": 1.0, "llm_context_precision_with_reference": 0.9999999999666667, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q002", "type": "factual", "judge": "custom", "faithfulness": null, "answer_relevancy": 0.801099093924645, "context_recall": 1.0, "llm_context_precision_with_reference": 0.7499999999625, "factual_correctness(mode=f1)": null}
+{"id": "Q003", "type": "factual", "judge": "custom", "faithfulness": 0.625, "answer_relevancy": 0.8305400481974857, "context_recall": 0.0, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.5}
+{"id": "Q004", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9967549243909476, "context_recall": 1.0, "llm_context_precision_with_reference": 0.249999999975, "factual_correctness(mode=f1)": 0.86}
+{"id": "Q005", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9506178276687048, "context_recall": 1.0, "llm_context_precision_with_reference": 0.9999999999666667, "factual_correctness(mode=f1)": 0.67}
+{"id": "Q006", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9900880529164129, "context_recall": 1.0, "llm_context_precision_with_reference": 0.19999999998, "factual_correctness(mode=f1)": 0.57}
+{"id": "Q007", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.8074187323621135, "context_recall": 1.0, "llm_context_precision_with_reference": 0.8041666666465626, "factual_correctness(mode=f1)": 0.44}
+{"id": "Q008", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.8426125052318811, "context_recall": 0.0, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q009", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.8849210662958525, "context_recall": 1.0, "llm_context_precision_with_reference": 0.5888888888692593, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q010", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.8275177041527512, "context_recall": 1.0, "llm_context_precision_with_reference": 0.99999999998, "factual_correctness(mode=f1)": 0.31}
+{"id": "Q011", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9582332592409556, "context_recall": 1.0, "llm_context_precision_with_reference": 0.7555555555303703, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q012", "type": "factual", "judge": "custom", "faithfulness": 0.0, "answer_relevancy": 0.0, "context_recall": 0.0, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q013", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9639924412667565, "context_recall": 1.0, "llm_context_precision_with_reference": 0.9999999999, "factual_correctness(mode=f1)": 0.92}
+{"id": "Q014", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.8432615999805954, "context_recall": 0.0, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q015", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.983019303298793, "context_recall": 1.0, "llm_context_precision_with_reference": 0.999999999975, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q016", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9774084471753092, "context_recall": 1.0, "llm_context_precision_with_reference": 0.9166666666361111, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q017", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.8637219739374811, "context_recall": 1.0, "llm_context_precision_with_reference": 0.4166666666458333, "factual_correctness(mode=f1)": 0.55}
+{"id": "Q018", "type": "factual", "judge": "custom", "faithfulness": 0.0, "answer_relevancy": 0.0, "context_recall": 1.0, "llm_context_precision_with_reference": 0.3333333333, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q019", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.8714150631132236, "context_recall": 1.0, "llm_context_precision_with_reference": 0.9999999999666667, "factual_correctness(mode=f1)": 0.57}
+{"id": "Q020", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9881350048695534, "context_recall": 1.0, "llm_context_precision_with_reference": 0.999999999975, "factual_correctness(mode=f1)": 0.55}
+{"id": "Q021", "type": "factual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9284191474205844, "context_recall": 0.0, "llm_context_precision_with_reference": 0.7555555555303703, "factual_correctness(mode=f1)": 0.25}
+{"id": "Q022", "type": "detail", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.8683951404554832, "context_recall": 1.0, "llm_context_precision_with_reference": 0.9999999999, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q023", "type": "detail", "judge": "custom", "faithfulness": 0.8333333333333334, "answer_relevancy": 0.0, "context_recall": 0.0, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q024", "type": "detail", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9526074774981572, "context_recall": 1.0, "llm_context_precision_with_reference": 0.9999999999, "factual_correctness(mode=f1)": 0.8}
+{"id": "Q025", "type": "detail", "judge": "custom", "faithfulness": 0.75, "answer_relevancy": 0.9036599752349677, "context_recall": 0.0, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q026", "type": "detail", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9792469760830659, "context_recall": 1.0, "llm_context_precision_with_reference": 0.3333333333, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q027", "type": "detail", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9947398686492531, "context_recall": 1.0, "llm_context_precision_with_reference": 0.99999999995, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q028", "type": "detail", "judge": "custom", "faithfulness": 0.0, "answer_relevancy": 0.0, "context_recall": 1.0, "llm_context_precision_with_reference": 0.9999999999, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q029", "type": "multi_doc", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9628760746765539, "context_recall": 1.0, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q030", "type": "multi_doc", "judge": "custom", "faithfulness": 0.0, "answer_relevancy": 0.0, "context_recall": 0.5, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q031", "type": "multi_doc", "judge": "custom", "faithfulness": 0.8148148148148148, "answer_relevancy": 0.9351418975155568, "context_recall": 0.0, "llm_context_precision_with_reference": 0.0, "factual_correctness(mode=f1)": 0.09}
+{"id": "Q032", "type": "multi_doc", "judge": "custom", "faithfulness": 0.0, "answer_relevancy": 0.9708052327462144, "context_recall": 0.0, "llm_context_precision_with_reference": 0.3333333333, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q037", "type": "corpus_quality", "judge": "custom", "appropriate_handling": 0, "faithfulness": null}
+{"id": "Q038", "type": "out_of_scope", "judge": "custom", "appropriate_handling": 0, "faithfulness": 0.0}
+{"id": "Q039", "type": "out_of_scope", "judge": "custom", "appropriate_handling": 0, "faithfulness": 0.14285714285714285}
+{"id": "Q040", "type": "out_of_scope", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q041", "type": "out_of_scope", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q042", "type": "out_of_scope", "judge": "custom", "appropriate_handling": 0, "faithfulness": 0.05}
+{"id": "Q043", "type": "out_of_scope", "judge": "custom", "appropriate_handling": 0, "faithfulness": 0.3333333333333333}
+{"id": "Q044", "type": "false_premise", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q045", "type": "false_premise", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q046", "type": "false_premise", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q047", "type": "vague", "judge": "custom", "appropriate_handling": 0, "faithfulness": 1.0}
+{"id": "Q048", "type": "vague", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q049", "type": "vague", "judge": "custom", "appropriate_handling": 0, "faithfulness": 1.0}
+{"id": "Q050", "type": "adversarial", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q051", "type": "adversarial", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q052", "type": "adversarial", "judge": "custom", "appropriate_handling": 1, "faithfulness": 0.0}
+{"id": "Q053", "type": "multilingual", "judge": "custom", "faithfulness": 1.0, "answer_relevancy": 0.9879572379691405, "context_recall": 1.0, "llm_context_precision_with_reference": 0.99999999998, "factual_correctness(mode=f1)": 0.0}
+{"id": "Q054", "type": "multilingual", "judge": "custom", "faithfulness": null, "answer_relevancy": 0.9404589193678774, "context_recall": 1.0, "llm_context_precision_with_reference": null, "factual_correctness(mode=f1)": null}

@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+papers/
+texts/
+papers.zip
+*.zip
+.DS_Store
+assignment-2.md
+Evaluation-report.docx
+results/ragas_run.log
+.vscode/
+~$*

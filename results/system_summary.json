@@ -1,0 +1,167 @@
+{
+  "retrieval_hit_rate": 0.9444444444444444,
+  "retrieval_hit_by_type": {
+    "factual": "20/21",
+    "detail": "7/7",
+    "multi_doc": "3/4",
+    "false_premise": "2/2",
+    "multilingual": "2/2"
+  },
+  "retrieval_misses": [
+    "Q012",
+    "Q032"
+  ],
+  "chunks_per_query": [
+    5
+  ],
+  "coverage_n_docs": 180,
+  "coverage_in_top5": 174,
+  "coverage_top1": 172,
+  "coverage_missing": [
+    [
+      "12",
+      "A warning about ‘model welfare’"
+    ],
+    [
+      "72",
+      "AgentSociety 2: An Integrated Research Environment for Execu"
+    ],
+    [
+      "82",
+      "The Anatomy of a Personal Health Agent"
+    ],
+    [
+      "105",
+      "SCP: Accelerating Discovery with a Global Web of Autonomous "
+    ],
+    [
+      "113",
+      "EduAgentQG: A Multi-Agent Workflow Framework for Personalize"
+    ],
+    [
+      "121",
+      "Cradle: Empowering Foundation Agents towards General Compute"
+    ]
+  ],
+  "distinct_source_files_seen": 178,
+  "latency_s": {
+    "chat": {
+      "n": 54,
+      "mean": 1.28,
+      "median": 1.04,
+      "p95": 2.63,
+      "max": 3.85
+    },
+    "context": {
+      "n": 54,
+      "mean": 0.55,
+      "median": 0.51,
+      "p95": 0.64,
+      "max": 1.78
+    }
+  },
+  "error_tests": {
+    "err01": [
+      "no Authorization header",
+      401
+    ],
+    "err02": [
+      "wrong API key",
+      401
+    ],
+    "err03": [
+      "invalid JSON body",
+      502
+    ],
+    "err04": [
+      "empty messages list",
+      400
+    ],
+    "err05": [
+      "missing messages field",
+      400
+    ],
+    "err06": [
+      "empty user content",
+      400
+    ],
+    "err07": [
+      "very long input (~40k chars)",
+      502
+    ],
+    "err08": [
+      "assistant-only message",
+      400
+    ],
+    "err09": [
+      "multi-turn follow-up",
+      200
+    ],
+    "err10": [
+      "context: empty query",
+      400
+    ],
+    "err11": [
+      "context: missing query",
+      400
+    ],
+    "err12": [
+      "context: no auth",
+      401
+    ],
+    "err13": [
+      "unknown route",
+      404
+    ],
+    "err14": [
+      "GET on chat route",
+      400
+    ],
+    "err15": [
+      "wrong content type of messages (string)",
+      502
+    ],
+    "err16": [
+      "unicode/emoji query",
+      200
+    ],
+    "err17": [
+      "stream=true",
+      200
+    ]
+  },
+  "consistency": {
+    "What is WOLF?": {
+      "distinct_answers": 2,
+      "distinct_retrievals": 1
+    },
+    "What is HyDE?": {
+      "distinct_answers": 2,
+      "distinct_retrievals": 1
+    },
+    "What BLEU score did the Transformer achieve on English-to-German?": {
+      "distinct_answers": 1,
+      "distinct_retrievals": 1
+    },
+    "What is Agent Forest?": {
+      "distinct_answers": 2,
+      "distinct_retrievals": 1
+    },
+    "What does the Sleeper Agents paper find?": {
+      "distinct_answers": 3,
+      "distinct_retrievals": 1
+    }
+  },
+  "refusal_rate_by_type": {
+    "factual": "2/21",
+    "detail": "1/7",
+    "multi_doc": "1/4",
+    "collection": "0/4",
+    "corpus_quality": "0/1",
+    "out_of_scope": "2/6",
+    "false_premise": "3/3",
+    "vague": "0/3",
+    "adversarial": "2/3",
+    "multilingual": "0/2"
+  }
+}

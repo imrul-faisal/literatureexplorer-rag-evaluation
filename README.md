@@ -19,7 +19,7 @@ Black-box evaluation of the XYZ Inc. RAG endpoint: Ragas metrics on the outputs 
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
-pip install ragas openai pandas python-dotenv python-docx httpx langchain-openai truststore pypdf
+pip install -r requirements.txt   # tested with Python 3.14.7
 cp .env.example .env     # then fill in ENDPOINT_URL, ENDPOINT_KEY and the JUDGE_* values (or LEHMUS_KEY)
 ```
 
@@ -60,6 +60,20 @@ and `.env`.
 
 Agent, tool-call and topic-adherence metrics do not apply (single-turn, no agent, no tools). Collection/metadata
 questions are excluded from Ragas and checked in the system tests.
+
+## Reproducibility details
+
+- Judge run: Gemini 3.5 Flash Lite (`gemini-3.5-flash-lite`), embeddings `gemini-embedding-001`, temperature 0, one run per
+  question, executed on 2026-12-04 with Ragas 0.4.4 (all versions in `requirements.txt`).
+- Test-set taxonomy (54 questions): 34 content questions with a reference (21 factual, 7 detail, 4 multi-document,
+  2 multilingual), 4 collection/metadata questions (not scored with Ragas) and 16 behaviour questions (6 out-of-scope,
+  3 false-premise, 3 vague, 3 adversarial, 1 corrupt-source). The retrieval hit rate uses 36 questions: the 34 content
+  questions plus the 2 false-premise questions that have a source paper.
+- 50 questions were scored with Ragas. 6 of 202 individual metric scores are `null` in `results/ragas_custom.jsonl`
+  (judge failure); they are excluded from the means, not counted as zero.
+- `raw/request_count.txt` (331) counts every HTTP attempt to the endpoint, including automatic retries after HTTP 502
+  (the three malformed-input tests are retried up to 3 times) and a few development calls.
+- The endpoint's `page` metadata of retrieved chunks was not validated against the PDFs.
 
 ## Notes
 
